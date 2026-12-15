@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>受注照会 - 販売管理システム</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f4f6f9;
+    font-family: "Hiragino Sans", "Noto Sans JP", "Meiryo", sans-serif;
+    font-size: 14px;
+    color: #1f2933;
+  }
+  header {
+    background: #ffffff;
+    border-bottom: 1px solid #dde2e8;
+    height: 56px;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  header .brand { font-size: 16px; font-weight: 700; color: #1d4ed8; }
+  header .user { font-size: 13px; color: #52606d; }
+  header .user b { color: #1f2933; font-weight: 600; margin-right: 20px; }
+  main { width: 1240px; margin: 24px auto 40px; }
+  .page-head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  h1 { font-size: 22px; font-weight: 700; margin: 0; }
+  .scrid { font-size: 12px; color: #7b8794; }
+  .alert {
+    background: #ecfdf3;
+    border: 1px solid #a6e9c1;
+    color: #116b3a;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    font-size: 13px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #dde2e8;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+  }
+  .card h2 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 16px;
+  }
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 40px;
+  }
+  .field label {
+    display: block;
+    font-size: 12px;
+    color: #52606d;
+    margin-bottom: 6px;
+  }
+  .field input, .field select {
+    font-family: inherit;
+    font-size: 14px;
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid #cbd2d9;
+    border-radius: 6px;
+    background: #fff;
+    width: 100%;
+  }
+  .range { display: flex; align-items: center; gap: 8px; }
+  .range input { width: 160px; }
+  .result-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 12px;
+  }
+  .result-head h2 { margin: 0; }
+  .count { font-size: 13px; color: #52606d; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 10px 10px;
+    border-bottom: 1px solid #e4e7eb;
+    white-space: nowrap;
+    text-align: left;
+  }
+  th {
+    background: #f5f7fa;
+    color: #52606d;
+    font-weight: 600;
+    font-size: 12px;
+    border-bottom: 1px solid #cbd2d9;
+  }
+  td.num, th.num { text-align: right; }
+  td.ctr, th.ctr { text-align: center; }
+  tr.total td {
+    font-weight: 700;
+    background: #f5f7fa;
+    border-bottom: none;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+  }
+  .b-done { background: #e3f8ec; color: #116b3a; }
+  .b-prep { background: #fff4dc; color: #8a5a00; }
+  .b-new  { background: #e6efff; color: #1d4ed8; }
+  .b-hold { background: #fde8e8; color: #9b1c1c; }
+  .actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .actions .right { display: flex; gap: 12px; }
+  button {
+    font-family: inherit;
+    font-size: 14px;
+    height: 40px;
+    min-width: 120px;
+    padding: 0 20px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .btn-secondary { background: #fff; border: 1px solid #cbd2d9; color: #1f2933; }
+  .btn-primary { background: #1d4ed8; border: 1px solid #1d4ed8; color: #fff; }
+  .btn-primary:disabled { background: #3a63de; border-color: #3a63de; color: #eef2ff; cursor: not-allowed; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">販売管理システム</div>
+  <div class="user">ログインユーザー：<b>佐藤 一郎</b>処理日：2026/12/11</div>
+</header>
+
+<main>
+  <div class="page-head">
+    <h1>受注照会</h1>
+    <span class="scrid">画面ID：SAL0210</span>
+  </div>
+
+  <div class="alert">検索が完了しました。</div>
+
+  <section class="card">
+    <h2>検索条件</h2>
+    <div class="form-grid">
+      <div class="field">
+        <label>受注日</label>
+        <div class="range">
+          <input type="text" value="2026/12/01"> ～ <input type="text" value="2026/12/10">
+        </div>
+      </div>
+      <div class="field">
+        <label>受注番号</label>
+        <input type="text" value="">
+      </div>
+      <div class="field">
+        <label>顧客コード</label>
+        <input type="text" value="">
+      </div>
+      <div class="field">
+        <label>顧客名</label>
+        <input type="text" value="">
+      </div>
+      <div class="field">
+        <label>担当者</label>
+        <select>
+          <option selected>（すべて）</option>
+          <option>佐藤 一郎</option>
+          <option>鈴木 花子</option>
+          <option>田中 健太</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>ステータス</label>
+        <select>
+          <option selected>（すべて）</option>
+          <option>受付済</option>
+          <option>出荷準備中</option>
+          <option>出荷済</option>
+          <option>保留</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="result-head">
+      <h2>検索結果</h2>
+      <span class="count">10件</span>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th class="ctr">No.</th>
+          <th>受注番号</th>
+          <th class="ctr">受注日</th>
+          <th>顧客コード</th>
+          <th>顧客名</th>
+          <th>商品名</th>
+          <th class="num">数量</th>
+          <th class="num">金額（円）</th>
+          <th class="ctr">ステータス</th>
+          <th>担当者</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="ctr">1</td><td>J2026120001</td><td class="ctr">2026/12/01</td><td>C10023</td><td>株式会社青葉商事</td><td>事務用デスク W1200</td><td class="num">5</td><td class="num">214,500</td><td class="ctr"><span class="badge b-done">出荷済</span></td><td>佐藤 一郎</td></tr>
+        <tr><td class="ctr">2</td><td>J2026120002</td><td class="ctr">2026/12/01</td><td>C10045</td><td>東和工業株式会社</td><td>オフィスチェア RX-2</td><td class="num">12</td><td class="num">316,800</td><td class="ctr"><span class="badge b-done">出荷済</span></td><td>鈴木 花子</td></tr>
+        <tr><td class="ctr">3</td><td>J2026120003</td><td class="ctr">2026/12/02</td><td>C10102</td><td>有限会社みなと物産</td><td>書庫 両開き H1800</td><td class="num">3</td><td class="num">98,700</td><td class="ctr"><span class="badge b-prep">出荷準備中</span></td><td>佐藤 一郎</td></tr>
+        <tr><td class="ctr">4</td><td>J2026120004</td><td class="ctr">2026/12/02</td><td>C10023</td><td>株式会社青葉商事</td><td>ホワイトボード 1800</td><td class="num">2</td><td class="num">45,600</td><td class="ctr"><span class="badge b-prep">出荷準備中</span></td><td>佐藤 一郎</td></tr>
+        <tr><td class="ctr">5</td><td>J2026120005</td><td class="ctr">2026/12/03</td><td>C10210</td><td>北斗システム株式会社</td><td>会議テーブル W2400</td><td class="num">1</td><td class="num">128,000</td><td class="ctr"><span class="badge b-new">受付済</span></td><td>田中 健太</td></tr>
+        <tr><td class="ctr">6</td><td>J2026120006</td><td class="ctr">2026/12/04</td><td>C10045</td><td>東和工業株式会社</td><td>パーティション H1600</td><td class="num">8</td><td class="num">176,000</td><td class="ctr"><span class="badge b-new">受付済</span></td><td>鈴木 花子</td></tr>
+        <tr><td class="ctr">7</td><td>J2026120007</td><td class="ctr">2026/12/04</td><td>C10318</td><td>株式会社さくら設計</td><td>製図用チェア DC-5</td><td class="num">4</td><td class="num">87,120</td><td class="ctr"><span class="badge b-new">受付済</span></td><td>田中 健太</td></tr>
+        <tr><td class="ctr">8</td><td>J2026120008</td><td class="ctr">2026/12/05</td><td>C10102</td><td>有限会社みなと物産</td><td>ロッカー 6人用</td><td class="num">2</td><td class="num">63,800</td><td class="ctr"><span class="badge b-hold">保留</span></td><td>佐藤 一郎</td></tr>
+        <tr><td class="ctr">9</td><td>J2026120009</td><td class="ctr">2026/12/07</td><td>C10425</td><td>中央物流株式会社</td><td>スチール棚 5段</td><td class="num">10</td><td class="num">154,000</td><td class="ctr"><span class="badge b-new">受付済</span></td><td>鈴木 花子</td></tr>
+        <tr><td class="ctr">10</td><td>J2026120010</td><td class="ctr">2026/12/08</td><td>C10210</td><td>北斗システム株式会社</td><td>モニターアーム デュアル</td><td class="num">6</td><td class="num">59,400</td><td class="ctr"><span class="badge b-new">受付済</span></td><td>田中 健太</td></tr>
+        <tr class="total"><td colspan="7" class="num">合計</td><td class="num">1,343,920</td><td></td><td></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="actions">
+    <button type="button" class="btn-secondary">戻る</button>
+    <div class="right">
+      <button type="button" class="btn-primary" disabled>更新</button>
+      <button type="button" class="btn-primary">帳票出力</button>
+    </div>
+  </div>
+</main>
+</body>
+</html>

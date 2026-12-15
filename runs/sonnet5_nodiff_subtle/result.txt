@@ -1,0 +1,37 @@
+```json
+{
+  "result": "差異あり",
+  "differences": [
+    {
+      "category": "寄せ",
+      "location": "検索結果表 受注番号列（データセル）",
+      "current": "中央寄せ",
+      "new": "左寄せ"
+    },
+    {
+      "category": "寄せ",
+      "location": "検索結果表 受注日列（データセル）",
+      "current": "中央寄せ",
+      "new": "左寄せ"
+    },
+    {
+      "category": "寄せ",
+      "location": "検索結果表 顧客コード列（データセル）",
+      "current": "中央寄せ",
+      "new": "左寄せ"
+    },
+    {
+      "category": "寄せ",
+      "location": "検索結果表 ステータス列（データセル）",
+      "current": "中央寄せ",
+      "new": "左寄せ"
+    },
+    {
+      "category": "寄せ",
+      "location": "検索結果表 担当者列（データセル）",
+      "current": "中央寄せ",
+      "new": "左寄せ"
+    }
+  ]
+}
+```

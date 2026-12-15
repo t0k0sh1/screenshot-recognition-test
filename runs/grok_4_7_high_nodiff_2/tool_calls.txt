@@ -1,0 +1,1 @@
+{"id": "item_7", "type": "command_execution", "command": "/bin/zsh -lc \"python3 -c \\\"import PIL; print('PIL', PIL.__version__)\\\" && which tesseract && tesseract --list-langs 2>&1 | head -50\"", "aggregated_output": "", "exit_code": null, "status": "failed"}

@@ -1,0 +1,5 @@
+{
+  "result": "差異なし",
+  "differences": []
+}
+

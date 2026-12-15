@@ -1,0 +1,41 @@
+{
+  "result": "差異あり",
+  "differences": [
+    {
+      "category": "値",
+      "location": "検索結果 No.3 金額",
+      "current": "98,700",
+      "new": "97,800"
+    },
+    {
+      "category": "値",
+      "location": "検索結果 No.6 受注日",
+      "current": "2026/12/04",
+      "new": "2026/12/03"
+    },
+    {
+      "category": "値",
+      "location": "検索結果 合計行 金額合計",
+      "current": "1,343,920",
+      "new": "1,343,020"
+    },
+    {
+      "category": "寄せ",
+      "location": "検索結果 金額(円) 列のデータセル（合計行の金額を含む）",
+      "current": "右寄せ",
+      "new": "左寄せ"
+    },
+    {
+      "category": "寄せ",
+      "location": "検索結果 数量 列のデータセル",
+      "current": "右寄せ",
+      "new": "中央寄せ"
+    },
+    {
+      "category": "ボタン状態",
+      "location": "更新ボタン",
+      "current": "非活性（帳票出力より薄い色で表示）",
+      "new": "活性（帳票出力と同じ色で表示）"
+    }
+  ]
+}

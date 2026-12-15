@@ -1,0 +1,17 @@
+{
+  "result": "差異あり",
+  "differences": [
+    {
+      "category": "値",
+      "location": "画面ID",
+      "current": "画面ID:SAL0210",
+      "new": "画面ID：SAL0210"
+    },
+    {
+      "category": "寄せ",
+      "location": "検索結果 No.列",
+      "current": "中央寄せ",
+      "new": "左寄せ"
+    }
+  ]
+}

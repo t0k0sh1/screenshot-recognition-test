@@ -1,0 +1,11 @@
+# Raw model run logs: large (base64 images, ~50MB) and contain local
+# environment details (plugin/MCP lists, socket paths, session IDs).
+# Each run's result.txt, tool_calls.txt and guard.log are kept instead.
+runs/**/stream.jsonl
+runs/**/events.jsonl
+runs/**/stderr.log
+runs/**/conversation_id.txt
+runs/*.log
+
+# OS files
+.DS_Store

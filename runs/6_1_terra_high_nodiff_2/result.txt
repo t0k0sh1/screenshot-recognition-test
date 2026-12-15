@@ -1,0 +1,11 @@
+{
+  "result": "差異あり",
+  "differences": [
+    {
+      "category": "ボタン状態",
+      "location": "更新ボタン",
+      "current": "非活性",
+      "new": "活性"
+    }
+  ]
+}

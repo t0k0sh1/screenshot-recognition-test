@@ -1,0 +1,9 @@
+(version 1)
+(allow default)
+; Hide the answer key, past results and other agents' transcripts from Codex
+; and from every process it spawns.
+(deny file-read* file-write*
+  (subpath "/Users/t0k0sh1/Workspace/screenshot-recognition-test")
+  (subpath "/Users/t0k0sh1/.claude")
+  (subpath "/Users/t0k0sh1/.gemini")
+  (subpath "/private/tmp/claude-502"))

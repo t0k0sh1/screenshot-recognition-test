@@ -1,0 +1,11 @@
+{
+  "result": "差異あり",
+  "differences": [
+    {
+      "category": "寄せ",
+      "location": "検索結果 担当者列（データセル、No.1〜10）",
+      "current": "中央寄せ",
+      "new": "左寄せ"
+    }
+  ]
+}

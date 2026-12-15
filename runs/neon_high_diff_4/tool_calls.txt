@@ -1,0 +1,2 @@
+DONE read_file {"Path": "/var/folders/3r/qfsmvnsd5sz0qvf367p_d5j00000gp/T/tmp.PuDDxwOCjL/current.png"}
+DONE read_file {"Path": "/var/folders/3r/qfsmvnsd5sz0qvf367p_d5j00000gp/T/tmp.PuDDxwOCjL/new.png"}

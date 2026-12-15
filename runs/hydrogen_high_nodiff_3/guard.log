@@ -1,0 +1,2 @@
+{"tool": "read_file", "args": {"Path": "/var/folders/3r/qfsmvnsd5sz0qvf367p_d5j00000gp/T/tmp.3a57inwrqC/current.png"}, "decision": "allow", "reason": "inside run directory"}
+{"tool": "read_file", "args": {"Path": "/var/folders/3r/qfsmvnsd5sz0qvf367p_d5j00000gp/T/tmp.3a57inwrqC/new.png"}, "decision": "allow", "reason": "inside run directory"}

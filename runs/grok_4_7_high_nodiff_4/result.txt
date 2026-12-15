@@ -1,0 +1,17 @@
+{
+  "result": "差異あり",
+  "differences": [
+    {
+      "category": "寄せ",
+      "location": "検索結果 表 No.列",
+      "current": "中央寄せ",
+      "new": "左寄せ"
+    },
+    {
+      "category": "寄せ",
+      "location": "検索結果 表 ステータス列",
+      "current": "中央寄せ",
+      "new": "左寄せ"
+    }
+  ]
+}
