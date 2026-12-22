@@ -10,3 +10,5 @@ runs/*.log
 # OS files
 .DS_Store
 runs/**/session_ids.txt
+# opencode tool-call logs contain raw session IDs and tool listings
+runs/ds41free_*/tool_calls.txt
