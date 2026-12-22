@@ -9,3 +9,4 @@ runs/*.log
 
 # OS files
 .DS_Store
+runs/**/session_ids.txt
