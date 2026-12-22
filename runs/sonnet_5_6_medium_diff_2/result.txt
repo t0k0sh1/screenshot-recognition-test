@@ -1,0 +1,47 @@
+{
+  "result": "差異あり",
+  "differences": [
+    {
+      "category": "値",
+      "location": "検索結果 No.3 金額（円）",
+      "current": "98,700",
+      "new": "97,800"
+    },
+    {
+      "category": "値",
+      "location": "検索結果 No.6 受注日",
+      "current": "2026/12/04",
+      "new": "2026/12/03"
+    },
+    {
+      "category": "値",
+      "location": "検索結果 No.9 担当者",
+      "current": "鈴木 花子",
+      "new": "田中 健太"
+    },
+    {
+      "category": "値",
+      "location": "検索結果 合計行 金額（円）",
+      "current": "1,343,920",
+      "new": "1,343,020"
+    },
+    {
+      "category": "寄せ",
+      "location": "検索結果 数量列（データセル）",
+      "current": "右寄せ",
+      "new": "中央寄せ"
+    },
+    {
+      "category": "寄せ",
+      "location": "検索結果 金額（円）列（データセルおよび合計値）",
+      "current": "右寄せ",
+      "new": "左寄せ"
+    },
+    {
+      "category": "ボタン状態",
+      "location": "更新ボタン",
+      "current": "非活性（帳票出力ボタンより淡い表示）",
+      "new": "活性"
+    }
+  ]
+}
